@@ -18,16 +18,16 @@
     "format": "biome check --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@tiptap/core": "^3.32.2",
-    "@tiptap/extension-list": "^3.32.2",
-    "@tiptap/extensions": "^3.32.2",
-    "@tiptap/markdown": "^3.32.2",
-    "@tiptap/pm": "^3.32.2",
-    "@tiptap/starter-kit": "^3.32.2",
-    "@types/node": "^24.19.2",
+    "@biomejs/biome": "^2.6.9",
+    "@tiptap/core": "^3.35.1",
+    "@tiptap/extension-list": "^3.35.1",
+    "@tiptap/extensions": "^3.35.1",
+    "@tiptap/markdown": "^3.35.1",
+    "@tiptap/pm": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
+    "@types/node": "^24.19.4",
     "esbuild": "^0.28.2",
-    "geist": "^1.9.0",
+    "geist": "^1.9.2",
     "typescript": "^7.0.2"
   },
   "config": {
